@@ -1,0 +1,61 @@
+
+/* ---------- MOBILE VIEW (default) ---------- */
+body {
+    background-color: #dedede;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+p {
+    font-size: 25px;
+    text-align: center;
+}
+
+a {
+    color: #000;
+    text-decoration: none;
+}
+
+.container div {
+    display: block;       /* stack divs vertically on mobile */
+    width: 90%;           /* almost full width */
+    margin: 5% auto;      /* centered with spacing */
+    padding: 2px;
+}
+
+.container div img {
+    width: 150px;
+    height: 150px;
+    display: block;
+    margin: auto;
+}
+
+/* ---------- TABLET VIEW (772px) ---------- */
+@media (min-width: 772px) {
+    .container div {
+        width: 45vw;          /* div takes 45% of viewport width */
+        display: inline-block; /* divs sit side by side */
+        vertical-align: top;
+        margin: 2%;            /* spacing between divs */
+    }
+
+    .container div img {
+        max-height: 30vh;      /* images limited to 30% viewport height */
+        width: auto;           /* maintain aspect ratio */
+    }
+}
+
+/* ---------- LARGE SCREEN VIEW (998px) ---------- */
+@media (min-width: 998px) {
+    .container div {
+        width: 30vw;  /* div takes 30% of viewport width*/
+        margin: 1.5%; /* optional spacing between divs */
+    }
+}
+//by Maelle Ilagan
